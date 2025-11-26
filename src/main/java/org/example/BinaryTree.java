@@ -68,8 +68,8 @@ public class BinaryTree {
     //PostOrden -> Izquierda, Derecha, Raiz
     public void postOrden(NodeTree root){
         if(root != null){
-            preOrden(root.getSonLeft());
-            preOrden(root.getSonRight());
+            postOrden(root.getSonLeft());
+            postOrden(root.getSonRight());
             System.out.print(root.getDataNode() + ", ");
         }
     }
